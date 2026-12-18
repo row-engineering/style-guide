@@ -1,4 +1,4 @@
-# Rest of World Style Guide
+# Rest of World: Style Guide
 
 This style guide documents the core visual identity and design principles for *Rest of World*. It is for designers, editors, developers, and partners working across our digital platforms, products, and branded materials.
 
